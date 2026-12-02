@@ -1,0 +1,384 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Создать структуру Go-модуля и базовые пакеты": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658321040
+      },
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658343885
+      },
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791659521943
+      }
+    ],
+    "1.2 Реализовать модуль конфигурации (TOML + EFS)": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658322154
+      },
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658352335
+      },
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791659835785
+      }
+    ],
+    "1.3 Реализовать логирование (5 МБ × 5, русский язык)": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658322269
+      },
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658360908
+      },
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791660581901
+      }
+    ],
+    "2.1 Реализовать режимы Установщика и административные полномочия": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658322538
+      },
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791660766480
+      }
+    ],
+    "2.2 Управление сервисной учётной записью Windows": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658322632
+      },
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791661018479
+      }
+    ],
+    "2.3 Работа с файлами, EFS и ACL": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658322726
+      },
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668100444
+      }
+    ],
+    "2.4 Регистрация и жизненный цикл Windows-службы": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658322811
+      },
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668111070
+      }
+    ],
+    "2.5 Мастер конфигурации и проверка доступа": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658322900
+      },
+      {
+        "executionId": "5e9f9453-c3ac-4004-a28b-a277c82f5f86",
+        "chatSessionId": "sess_99fb1acd-a5e5-48e9-8b71-fd70b6d97062",
+        "timestamp": 1791668735169
+      }
+    ],
+    "3.1 Реализовать мониторинг каталога через ReadDirectoryChangesW": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323007
+      },
+      {
+        "executionId": "5e9f9453-c3ac-4004-a28b-a277c82f5f86",
+        "chatSessionId": "sess_99fb1acd-a5e5-48e9-8b71-fd70b6d97062",
+        "timestamp": 1791668744394
+      }
+    ],
+    "3.2 Реализовать фильтрацию файлов по маскам": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323083
+      }
+    ],
+    "3.3 Реализовать стабилизацию файлов": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323204
+      },
+      {
+        "executionId": "ab47acb2-22ff-4884-aee5-ee979fbe4c10",
+        "chatSessionId": "sess_3543e15a-369d-4bac-ac1b-3b94482c580b",
+        "timestamp": 1791689330827
+      }
+    ],
+    "4.1 Реализовать блокирующую проверку MSSQL (RESTORE VERIFYONLY)": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323310
+      }
+    ],
+    "4.2 Реализовать вычисление SHA-256 и формат Sidecar": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323373
+      }
+    ],
+    "5.1 Реализовать независимую доставку в SMB": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323440
+      }
+    ],
+    "5.2 Реализовать независимую доставку в FTP/FTPS": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323506
+      }
+    ],
+    "6.1 Реализовать детерминированную ротацию файлов": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323575
+      }
+    ],
+    "6.2 Реализовать независимую ротацию для каждого назначения": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323648
+      }
+    ],
+    "7.1 Реализовать политику таймаутов и повторов": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323721
+      },
+      {
+        "executionId": "7149b600-e25b-4b19-b004-6f547ddf0bc2",
+        "chatSessionId": "sess_e3b0b82b-c164-4c27-bd37-31ff50ae6fe4",
+        "timestamp": 1791708630217
+      },
+      {
+        "executionId": "7149b600-e25b-4b19-b004-6f547ddf0bc2",
+        "chatSessionId": "sess_e3b0b82b-c164-4c27-bd37-31ff50ae6fe4",
+        "timestamp": 1791708662289
+      }
+    ],
+    "7.2 Реализовать контроль прогресса операций": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323800
+      },
+      {
+        "executionId": "7149b600-e25b-4b19-b004-6f547ddf0bc2",
+        "chatSessionId": "sess_e3b0b82b-c164-4c27-bd37-31ff50ae6fe4",
+        "timestamp": 1791708638317
+      }
+    ],
+    "7.3 Реализовать watchdog и восстановление после зависания": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323873
+      },
+      {
+        "executionId": "7149b600-e25b-4b19-b004-6f547ddf0bc2",
+        "chatSessionId": "sess_e3b0b82b-c164-4c27-bd37-31ff50ae6fe4",
+        "timestamp": 1791708646790
+      }
+    ],
+    "8.1 Реализовать Health API с проверкой доступа по CIDR": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658323939
+      }
+    ],
+    "8.2 Реализовать Metrics API для Prometheus/Zabbix": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658324005
+      }
+    ],
+    "9.1 Реализовать SMTP-уведомления": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658324083
+      }
+    ],
+    "10.1 Реализовать режим обновления с сохранением конфигурации": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658324154
+      }
+    ],
+    "10.2 Реализовать режим удаления с подтверждениями": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658324239
+      }
+    ],
+    "11.1 Создать unit-тесты чистой логики": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658324313
+      }
+    ],
+    "11.2 Создать интеграционные тесты": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658324386
+      }
+    ],
+    "11.3 Создать документацию": [
+      {
+        "executionId": "04dc72cb-b5e2-4808-ab83-5bcd80435035",
+        "chatSessionId": "sess_c68fafb5-72a8-4400-8742-7ce19e32d66a",
+        "timestamp": 1791658324552
+      }
+    ],
+    "12.1 Написать property test P-01: Round trip Конфигурации": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668085876
+      }
+    ],
+    "12.2 Написать property test P-02: Безопасная фильтрация пути": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668085939
+      }
+    ],
+    "12.3 Написать property test P-03: Граница Стабилизации": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668086008
+      }
+    ],
+    "12.4 Написать property test P-04: Round trip Sidecar": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668086045
+      }
+    ],
+    "12.5 Написать property test P-05: Эквивалентность SMB-проверки": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668086089
+      }
+    ],
+    "12.6 Написать property test P-06: Независимость назначений": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668086130
+      }
+    ],
+    "12.7 Написать property test P-07: Детерминированная Ротация": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668086173
+      }
+    ],
+    "12.8 Написать property test P-08: Атомарность reload": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668086215
+      }
+    ],
+    "12.9 Написать property test P-09: MSSQL gate": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668086275
+      }
+    ],
+    "12.10 Написать property test P-10: Ограниченный exponential backoff": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668086349
+      }
+    ],
+    "12.11 Написать property test P-11: Строгая граница отсутствия прогресса": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668086390
+      }
+    ],
+    "12.12 Написать property test P-12: Полный fan-out Оповещений": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668086438
+      }
+    ],
+    "12.13 Написать property test P-13: CIDR как единственный источник решения о доступе": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668086481
+      }
+    ],
+    "12.14 Написать property test P-14: Безопасный round trip Health JSON": [
+      {
+        "executionId": "159fc39e-98a4-4052-8273-f4c69ef2e0d4",
+        "chatSessionId": "sess_6fa96cab-46ef-4474-9f4b-92b5d48d9af3",
+        "timestamp": 1791668086526
+      }
+    ]
+  }
+}
